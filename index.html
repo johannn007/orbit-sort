@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#100c38" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./orbit-192.png" />
+    <link rel="apple-touch-icon" href="./orbit-192.png" />
+    <title>Orbit Sort</title>
+    <script type="module" crossorigin src="./assets/index-DaD2zQxg.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BvRfqNdE.css">
+  </head>
+  <body>
+    <canvas id="sky"></canvas>
+    <div id="planet"><i></i></div>
+    <div id="moon"></div>
+    <header>
+      <div class="brand">
+        <div class="logo"><i></i></div>
+        Orbit<span>Sort</span>
+      </div>
+      <button id="levels" data-icon="grid-2x2" title="Level wählen">
+        Level wählen
+      </button>
+      <button
+        id="fullscreen"
+        aria-keyshortcuts="F"
+        aria-label="Vollbild"
+      ></button>
+      <button id="sound" aria-label="Ton"></button
+      ><button
+        id="options"
+        aria-label="Einstellungen"
+        data-icon="settings"
+      ></button>
+    </header>
+    <main>
+      <section>
+        <h1><span id="title"></span></h1>
+        <div id="stats"></div>
+      </section>
+      <div id="playfield"><div id="board"></div></div>
+      <footer>
+        <p id="message" aria-live="polite"></p>
+        <nav>
+          <button id="undo" data-icon="undo-2">Zurück</button>
+          <button id="restart" data-icon="rotate-ccw">Neustart</button>
+          <button id="hint" data-icon="lightbulb">Hinweis</button>
+          <button id="extra" data-icon="plus">Extra-Stab</button>
+        </nav>
+      </footer>
+    </main>
+    <dialog></dialog>
+  </body>
+</html>
